@@ -1,6 +1,6 @@
 {
   "name": "ריתמוס - פיקוח מזיקים",
-  "short_name": "ריתמוס",
+  "short_name": "פיקוח-מזיקים",
   "description": "פיקוח מזיקים במטעים",
   "start_url": "/",
   "display": "standalone",
